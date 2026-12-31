@@ -4,6 +4,10 @@ A lightweight, native Rust port of [`exelban/stats`](https://github.com/exelban/
 
 ![WinStats bar](assets/bar.png)
 
+<p align="center">
+  <img src="assets/preview.gif" width="460" alt="WinStats animated preview" />
+</p>
+
 <p align="left">
   <img src="assets/cpu.png" width="210" alt="CPU popup" />
   <img src="assets/ram.png" width="210" alt="RAM popup" />
