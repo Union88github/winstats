@@ -2,20 +2,39 @@
   <img src="assets/header.png" alt="WinStats — A native Rust port of Stats for Windows 10" />
 </p>
 
-A lightweight, native Rust port of [`exelban/stats`](https://github.com/exelban/stats) built for Windows 10. Lives in the system tray (no taskbar clutter, no Electron, no runtime dependencies) with a draggable floating widget strip and click-to-open detail popups.
-
-![WinStats bar](assets/wb_bar.png)
+<p align="center">
+  A lightweight, native Rust port of <a href="https://github.com/exelban/stats">exelban/stats</a> built for Windows 10.<br />
+  Lives in the system tray — no taskbar clutter, no Electron, single 3.67 MB executable.
+</p>
 
 <p align="center">
-  <img src="assets/wb_preview.gif" width="460" alt="WinStats animated preview" />
+  <img src="assets/wb_bar.png" width="680" alt="WinStats bar" />
 </p>
 
-<p align="left">
-  <img src="assets/wb_cpu.png" width="210" alt="CPU popup" />
-  <img src="assets/wb_ram.png" width="210" alt="RAM popup" />
-  <img src="assets/wb_gpu.png" width="210" alt="GPU popup" />
-  <img src="assets/wb_clock.png" width="210" alt="Clock popup" />
+<p align="center">
+  <img src="assets/wb_preview.gif" width="440" alt="WinStats animated preview" />
 </p>
+
+## Modules
+
+<table>
+  <tr>
+    <th align="center">CPU</th>
+    <th align="center">RAM</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="assets/wb_cpu.png" width="300" alt="CPU popup" /></td>
+    <td align="center" valign="top"><img src="assets/wb_ram.png" width="300" alt="RAM popup" /></td>
+  </tr>
+  <tr>
+    <th align="center">GPU</th>
+    <th align="center">Clock</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="assets/wb_gpu.png" width="300" alt="GPU popup" /></td>
+    <td align="center" valign="top"><img src="assets/wb_clock.png" width="300" alt="Clock popup" /></td>
+  </tr>
+</table>
 
 ## Features
 
