@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/header.png" alt="WinStats — A native Rust port of Stats for Windows 10" />
+  <img src="assets/header.png" alt="WinStats" />
 </p>
 
 <p align="center">
-  A lightweight, native Rust port of <a href="https://github.com/exelban/stats">exelban/stats</a> built for Windows 10.<br />
-  Lives in the system tray — no taskbar clutter, no Electron, single 3.67 MB executable.
+  A native Rust port of <a href="https://github.com/exelban/stats">exelban/stats</a> for Windows 10.<br />
+  Runs in the system tray as a single 3.67 MB binary with no Electron or extra runtime.
 </p>
 
 <p align="center">
@@ -36,25 +36,29 @@
   </tr>
 </table>
 
-## Features
+## What it shows
 
-- **CPU** — Real System / User / Idle breakdown (Win32 `GetSystemTimes`), dual-color donut gauge, 180-sample history chart, per-core bar chart, rolling 1m / 5m / 15m load averages, frequency, uptime, and top 8 processes.
-- **GPU** — Adapter name, VRAM, driver version, live 3D engine utilization % and history chart.
-- **RAM** — Usage donut with swap arc, stacked horizontal breakdown bar, memory pressure status, history chart, and top 8 processes.
-- **Disk** — Total and per-drive capacity bars plus mirrored Write / Read activity chart.
-- **Network** — Compact upload / download arrows in the bar, mirrored bandwidth chart, connectivity history grid with latency (`ms`), session totals, adapter name, and local IP.
-- **Battery** — Auto-detected via Win32 `GetSystemPowerStatus` with charge state, battery graphic, history chart, and remaining time.
-- **Clock / Calendar** — Live clock in the bar with a month calendar popup highlighting today, local time, and UTC.
-- **System Tray** — Runs cleanly in the Windows 10 notification tray (`Show / Hide Bar` and `Quit WinStats`).
-- **Dark & Light Themes** — Toggle modules, theme, and refresh rate in Settings (`%APPDATA%\winstats\config.json`).
+The bar sits on your desktop (draggable by the grip on the left) and stays out of your taskbar. Left-click the tray icon to hide or show it, or right-click to quit.
 
-## Notes & Limitations
+Click any module to open its popup:
 
-- Thermal sensors (CPU/GPU temperatures) and fan RPM control on Windows require a kernel driver or admin privileges (such as LibreHardwareMonitor) and are intentionally left out of the non-admin v0.1 build.
+- CPU shows real System, User, and Idle splits from Win32 `GetSystemTimes`, a 180-sample history graph, per-core bars, rolling 1m/5m/15m load averages, frequency, uptime, and the top 8 processes.
+- GPU shows your adapter name, VRAM, driver version, and live 3D load history.
+- RAM shows a donut with swap arc, a stacked usage bar, memory pressure, history, and the top 8 memory-hungry processes.
+- Disk shows total and per-drive usage bars along with a mirrored write/read activity chart.
+- Network shows upload/download speeds in the bar, a mirrored bandwidth chart, connectivity history squares with latency in ms, session totals, adapter name, and local IP.
+- Battery detects laptop power automatically using Win32 `GetSystemPowerStatus` and shows charge state, level history, and remaining time.
+- Clock shows the current time and date in the bar and opens a month calendar with today circled, local time, and UTC.
 
-## Build & Run
+Settings live behind the sliders button on the bar and save to `%APPDATA%\winstats\config.json`. You can toggle individual modules, switch between dark and light themes, and adjust the refresh rate.
 
-Requires [Rust](https://rustup.rs/) (stable MSVC toolchain on Windows).
+## Limits
+
+CPU/GPU temperatures and fan control on Windows need admin access or a kernel driver (like LibreHardwareMonitor), so v0.1 skips them to stay lightweight and run without elevation.
+
+## Build it yourself
+
+You need [Rust](https://rustup.rs/) with the MSVC toolchain on Windows.
 
 ```powershell
 cargo build --release
@@ -63,4 +67,4 @@ cargo build --release
 
 ## Credits
 
-Design language, layout constants, color palette, and module structure are directly inspired by and ported from [exelban/stats](https://github.com/exelban/stats) (MIT).
+The layout, colors, and module design come straight from [exelban/stats](https://github.com/exelban/stats) (MIT).
