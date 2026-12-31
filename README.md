@@ -1,4 +1,6 @@
-# WinStats
+<p align="center">
+  <img src="assets/header.png" alt="WinStats — A native Rust port of Stats for Windows 10" />
+</p>
 
 A lightweight, native Rust port of [`exelban/stats`](https://github.com/exelban/stats) built for Windows 10. Lives in the system tray (no taskbar clutter, no Electron, no runtime dependencies) with a draggable floating widget strip and click-to-open detail popups.
 
