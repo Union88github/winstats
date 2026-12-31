@@ -2,17 +2,17 @@
 
 A lightweight, native Rust port of [`exelban/stats`](https://github.com/exelban/stats) built for Windows 10. Lives in the system tray (no taskbar clutter, no Electron, no runtime dependencies) with a draggable floating widget strip and click-to-open detail popups.
 
-![WinStats bar](assets/bar.png)
+![WinStats bar](assets/wb_bar.png)
 
 <p align="center">
-  <img src="assets/preview.gif" width="460" alt="WinStats animated preview" />
+  <img src="assets/wb_preview.gif" width="460" alt="WinStats animated preview" />
 </p>
 
 <p align="left">
-  <img src="assets/cpu.png" width="210" alt="CPU popup" />
-  <img src="assets/ram.png" width="210" alt="RAM popup" />
-  <img src="assets/gpu.png" width="210" alt="GPU popup" />
-  <img src="assets/clock.png" width="210" alt="Clock popup" />
+  <img src="assets/wb_cpu.png" width="210" alt="CPU popup" />
+  <img src="assets/wb_ram.png" width="210" alt="RAM popup" />
+  <img src="assets/wb_gpu.png" width="210" alt="GPU popup" />
+  <img src="assets/wb_clock.png" width="210" alt="Clock popup" />
 </p>
 
 ## Features
